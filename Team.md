@@ -1,5 +1,5 @@
 Team
-- costin grigore2
+- costin grigore
 - calafeteanu tudor-alexandru
 - Dima Catalin Stefan
 - Bogdan Dinescu
@@ -18,3 +18,4 @@ Team
 - Gheorghe Andrei Alexandru
 - Delicostea Robert-Alexandru
 - Marius-Gabriel Ciurea
+- Marian Buturache
