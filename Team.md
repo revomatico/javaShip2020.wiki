@@ -3,4 +3,4 @@ Team
 - calafeteanu tudor-alexandru
 - Dima Catalin Stefan
 - Bogdan Dinescu
-- Tilmaciu Constantin-Madalin
+- Rudaru Alin-Ionut
