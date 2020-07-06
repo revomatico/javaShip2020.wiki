@@ -23,3 +23,4 @@ Team
 - Andreea Neculai
 - Cristian Ocheana
 - Nastase Maria
+- Cican Robert
