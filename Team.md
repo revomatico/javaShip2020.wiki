@@ -6,3 +6,4 @@ Team
 - Porumboi Horea Ioan
 - Iliescu Lucian-Marius
 - Adrian Argint
+- Mihăiță-Cătălin Pavel
