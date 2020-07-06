@@ -6,3 +6,4 @@ Team
 - Porumboi Horea Ioan
 - Antonia Munteanu
 - Filimon Adrian
+- Laura-Elena Cozma
