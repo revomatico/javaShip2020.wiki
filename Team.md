@@ -10,3 +10,4 @@ Team
 - Adrian Argint
 - Vlad Breaban
 - George Budau
+- Iliescu Lucian-Marius
