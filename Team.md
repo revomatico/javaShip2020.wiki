@@ -3,4 +3,6 @@ Team
 - calafeteanu tudor-alexandru
 - Dima Catalin Stefan
 - Bogdan Dinescu
-- Delicostea Robert-Alexandru
+- Porumboi Horea Ioan
+- Antonia Munteanu
+- Filimon Adrian
