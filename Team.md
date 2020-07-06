@@ -12,4 +12,4 @@ Team
 - George Budau
 - Iliescu Lucian-Marius
 - Villy Nicolae
-- Delicostea Robert-Alexandru
+- Cristian Ocheana
