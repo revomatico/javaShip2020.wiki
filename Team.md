@@ -13,3 +13,4 @@ Team
 - Iliescu Lucian-Marius
 - Villy Nicolae
 - Rudaru Alin-Ionut
+- Incrosnatu Diana
