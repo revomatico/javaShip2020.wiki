@@ -20,3 +20,4 @@ Team
 - Marius-Gabriel Ciurea
 - Marian Buturache
 - Tilmaciu Constantin-Madalin
+- Andreea Neculai
