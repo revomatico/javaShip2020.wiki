@@ -16,3 +16,4 @@ Team
 - Mihaita-Catalin Pavel
 - Mucioniu Andrei
 - Gheorghe Andrei Alexandru
+- Delicostea Robert-Alexandru
