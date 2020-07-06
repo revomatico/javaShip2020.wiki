@@ -24,3 +24,4 @@ Team
 - Cristian Ocheana
 - Nastase Maria
 - Cican Robert
+- Aurelia Cadar
