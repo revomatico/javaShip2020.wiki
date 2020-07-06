@@ -21,3 +21,4 @@ Team
 - Marian Buturache
 - Tilmaciu Constantin-Madalin
 - Andreea Neculai
+- Cristian Ocheana
