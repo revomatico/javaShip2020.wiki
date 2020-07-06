@@ -17,3 +17,4 @@ Team
 - Mucioniu Andrei
 - Gheorghe Andrei Alexandru
 - Delicostea Robert-Alexandru
+- Marius-Gabriel Ciurea
