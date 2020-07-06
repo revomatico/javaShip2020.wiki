@@ -9,3 +9,4 @@ Team
 - Laura-Elena Cozma
 - Adrian Argint
 - Vlad Breaban
+- Mucioniu Andrei
