@@ -7,3 +7,4 @@ Team
 - Antonia Munteanu
 - Filimon Adrian
 - Laura-Elena Cozma
+- Adrian Argint
