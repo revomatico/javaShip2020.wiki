@@ -22,3 +22,4 @@ Team
 - Tilmaciu Constantin-Madalin
 - Andreea Neculai
 - Cristian Ocheana
+- Nastase Maria
