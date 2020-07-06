@@ -8,4 +8,4 @@ Team
 - Filimon Adrian
 - Laura-Elena Cozma
 - Adrian Argint
-- Mihăiță-Cătălin Pavel
+- Vlad Breaban
