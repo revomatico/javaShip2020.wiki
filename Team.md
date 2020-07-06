@@ -25,3 +25,4 @@ Team
 - Nastase Maria
 - Cican Robert
 - Aurelia Cadar
+- Incrosnatu Diana
