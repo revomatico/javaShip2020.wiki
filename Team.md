@@ -14,3 +14,4 @@ Team
 - Villy Nicolae
 - Rudaru Alin-Ionut
 - Mihaita-Catalin Pavel
+- Mucioniu Andrei
