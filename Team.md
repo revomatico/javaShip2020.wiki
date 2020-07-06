@@ -4,4 +4,4 @@ Team
 - Dima Catalin Stefan
 - Bogdan Dinescu
 - Porumboi Horea Ioan
-- Antonia Munteanu
+- Iliescu Lucian-Marius
