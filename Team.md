@@ -8,3 +8,4 @@ Team
 - Filimon Adrian
 - Laura-Elena Cozma
 - Adrian Argint
+- Andreea Neculai
