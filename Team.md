@@ -28,3 +28,4 @@ Team
 - Incrosnatu Diana
 - Octavian Teculescu
 - Apostol Alexandru
+- Tabacitu Alina Bianca
