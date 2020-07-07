@@ -27,3 +27,4 @@ Team
 - Aurelia Cadar
 - Incrosnatu Diana
 - Octavian Teculescu
+- Apostol Alexandru
