@@ -26,3 +26,4 @@ Team
 - Cican Robert
 - Aurelia Cadar
 - Incrosnatu Diana
+- Octavian Teculescu
