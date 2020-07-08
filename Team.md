@@ -30,3 +30,4 @@ Team
 - Octavian Teculescu
 - Apostol Alexandru
 - Tabacitu Alina Bianca
+- Anca Mihaela Enache
