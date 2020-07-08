@@ -1,9 +1,10 @@
 Team
-- costin grigore
-- calafeteanu tudor-alexandru
-- Dima Catalin Stefan
-- Bogdan Dinescu
-- Porumboi Horea Ioan
+- _costin grigore_
+- **calafeteanu** tudor-alexandru
+- team1
+  - Dima Catalin Stefan
+  - Bogdan Dinescu
+  - Porumboi Horea Ioan
 - Antonia Munteanu
 - Filimon Adrian
 - Laura-Elena Cozma
